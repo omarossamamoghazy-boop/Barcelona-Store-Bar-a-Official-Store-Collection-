@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html" class="js-admin-only" style="display:none;">Admin</a>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Login</span></a>
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+</aside>
+
+<section class="page-banner">
+    <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Privacy Policy</span></nav>
+        <h1>Privacy Policy</h1>
+        <p>How Barcelona Store handles your personal data, password security and account sessions.</p>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container" style="max-width:860px;">
+        <div class="form-card" style="display:grid;gap:22px;">
+            <div>
+                <h2 style="font-family:var(--font-display);font-size:1.55rem;color:var(--gold-400);margin-bottom:8px;">1. About This Store</h2>
+                <p style="color:var(--text-secondary);">Barcelona Store is a fan-made store for FC Barcelona supporters. All FC Barcelona logos, trademarks, and photography remain the property of their respective owners.</p>
+            </div>
+            <div>
+                <h2 style="font-family:var(--font-display);font-size:1.55rem;color:var(--gold-400);margin-bottom:8px;">2. How We Store Your Data</h2>
+                <p style="color:var(--text-secondary);">Your registration details, orders, shopping carts, product reviews, contact messages, and newsletter subscriptions are stored securely and used only to run your store experience.</p>
+            </div>
+            <div>
+                <h2 style="font-family:var(--font-display);font-size:1.55rem;color:var(--gold-400);margin-bottom:8px;">3. Security Measures</h2>
+                <p style="color:var(--text-secondary);">Passwords are never stored in plain text — they are always encrypted before being saved. We protect your data against common web attacks, and your login session is kept secure on every visit.</p>
+            </div>
+            <div>
+                <h2 style="font-family:var(--font-display);font-size:1.55rem;color:var(--gold-400);margin-bottom:8px;">4. Your Control</h2>
+                <p style="color:var(--text-secondary);">Registered users may update their name, phone, city, and shipping address anytime from <a href="profile.html" style="color:var(--gold-400);text-decoration:underline;">My Profile</a> or contact us via <a href="contact.html" style="color:var(--gold-400);text-decoration:underline;">Contact Support</a>.</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong></span>
+            <a href="index.html">Back to Home</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

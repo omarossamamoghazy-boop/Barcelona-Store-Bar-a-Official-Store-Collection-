@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="about.html" class="active">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html" class="js-admin-only" style="display:none;">Admin</a>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Login</span></a>
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="cart.html">My Cart</a>
+        <a href="login.html" id="mobileAuthLink">Login / Register</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+</aside>
+
+<section class="page-banner">
+    <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>About</span></nav>
+        <h1>About Barcelona Store</h1>
+        <p>Your home for authentic FC Barcelona jerseys, player editions and limited collector drops, delivered across Egypt.</p>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container">
+        <div class="product-detail-layout" style="align-items:center;">
+            <div style="border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border-gold);box-shadow:var(--shadow-lg);">
+                <img src="assets/images/team.jpg" alt="FC Barcelona Squad at Spotify Camp Nou" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+            <div>
+                <span class="eyebrow">Més Que Un Club</span>
+                <h2 class="section-title" style="margin-bottom:14px;">Our Story &amp; Evolution</h2>
+                <p style="color:var(--text-secondary);margin-bottom:14px;">
+                    <strong>Barcelona Store</strong> is a fan-driven home for Barça supporters in Egypt, bringing the Blaugrana spirit of <em>Més que un club</em> to every kit we sell.
+                </p>
+                <p style="color:var(--text-secondary);margin-bottom:20px;">
+                    From the classic home and away shirts to Lamine Yamal and Pedri player editions, training wear and ultra-rare limited drops, every piece is chosen to celebrate the club's colours and heritage, with simple ordering and fast delivery across Egypt.
+                </p>
+                <div class="features-strip" style="grid-template-columns:1fr 1fr;gap:14px;">
+                    <div class="feature-tile">
+                        <div class="feature-icon" aria-hidden="true">🗄️</div>
+                        <div><h4>Authentic Kits</h4><p>Home, away and player editions inspired by the Blaugrana.</p></div>
+                    </div>
+                    <div class="feature-tile">
+                        <div class="feature-icon" aria-hidden="true">⚡</div>
+                        <div><h4>Fast Delivery</h4><p>Express shipping across Egypt, free over EGP 5,000.</p></div>
+                    </div>
+                    <div class="feature-tile">
+                        <div class="feature-icon" aria-hidden="true">🔐</div>
+                        <div><h4>Secure Shopping</h4><p>Protected accounts and a safe, simple checkout.</p></div>
+                    </div>
+                    <div class="feature-tile">
+                        <div class="feature-icon" aria-hidden="true">📱</div>
+                        <div><h4>Mobile Friendly</h4><p>Shop comfortably on any phone, tablet or computer.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong> · Barça Official Store Collection</span>
+            <div style="display:flex;gap:18px;">
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

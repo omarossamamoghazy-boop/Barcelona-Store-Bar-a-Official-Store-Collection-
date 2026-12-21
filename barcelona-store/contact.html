@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="admin.html" class="js-admin-only" style="display:none;">Admin</a>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Login</span></a>
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="cart.html">My Cart</a>
+        <a href="login.html" id="mobileAuthLink">Login / Register</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+</aside>
+
+<section class="page-banner">
+    <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></nav>
+        <h1>Contact Support</h1>
+        <p>Questions about sizing, orders, or restocks? Send us a message and our support team will get back to you.</p>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container product-detail-layout" style="gap:36px;">
+        <div>
+            <span class="eyebrow">Get In Touch</span>
+            <h2 class="section-title" style="margin-bottom:18px;">Barcelona Store Egypt</h2>
+            <p style="color:var(--text-secondary);margin-bottom:24px;">Our Culers support team responds within 24 hours, Saturday through Thursday.</p>
+
+            <div style="display:grid;gap:14px;">
+                <div class="feature-tile">
+                    <div class="feature-icon" aria-hidden="true">📧</div>
+                    <div><h4>Email</h4><p>barcelonastore@gmail.com</p></div>
+                </div>
+                <div class="feature-tile">
+                    <div class="feature-icon" aria-hidden="true">📞</div>
+                    <div><h4>Phone / WhatsApp</h4><p>+20 100 123 4567</p></div>
+                </div>
+                <div class="feature-tile">
+                    <div class="feature-icon" aria-hidden="true">📍</div>
+                    <div><h4>Location</h4><p>Cairo &amp; Alexandria, Egypt</p></div>
+                </div>
+                <div class="feature-tile">
+                    <div class="feature-icon" aria-hidden="true">🕒</div>
+                    <div><h4>Working Hours</h4><p>10:00 AM – 10:00 PM (EET)</p></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-card">
+            <h2 style="font-family:var(--font-display);font-size:1.8rem;text-transform:uppercase;margin-bottom:16px;">Send a Message</h2>
+            <div id="contactAlert" class="alert" role="alert"></div>
+
+            <form id="contactForm" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="contactName">Full Name</label>
+                        <input type="text" id="contactName" class="form-control" placeholder="Your full name" required>
+                        <small id="contactNameError" class="field-error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" class="form-control" placeholder="you@example.com" required>
+                        <small id="contactEmailError" class="field-error"></small>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="contactPhone">Phone (Optional)</label>
+                        <input type="tel" id="contactPhone" class="form-control" placeholder="+20 100 123 4567">
+                        <small id="contactPhoneError" class="field-error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="contactSubject">Subject</label>
+                        <input type="text" id="contactSubject" class="form-control" placeholder="e.g., Size Inquiry" required>
+                        <small id="contactSubjectError" class="field-error"></small>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="contactMessage">Message</label>
+                    <textarea id="contactMessage" class="form-control" placeholder="Write your message here (minimum 10 characters)..." required></textarea>
+                    <small id="contactMessageError" class="field-error"></small>
+                </div>
+                <button type="submit" class="btn btn-gold btn-lg btn-block">Send Message</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong></span>
+            <div style="display:flex;gap:18px;">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="privacy.html">Privacy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

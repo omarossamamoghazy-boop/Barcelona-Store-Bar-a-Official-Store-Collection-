@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html" class="js-admin-only" style="display:none;">Admin</a>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Login</span></a>
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="cart.html">My Cart</a>
+        <a href="login.html" id="mobileAuthLink">Login / Register</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</aside>
+
+<section class="page-banner">
+    <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Shopping Cart</span></nav>
+        <h1>My Shopping Cart</h1>
+        <p>Adjust quantities, remove items, and review automatic subtotal &amp; free shipping calculations.</p>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container cart-layout">
+        <div id="cartItemsContainer" aria-live="polite">
+            <div class="skeleton-card" style="height:180px;"></div>
+        </div>
+        <aside id="cartSummaryCard" class="summary-card"></aside>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong></span>
+            <a href="shirts.html">Continue Shopping &rarr;</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

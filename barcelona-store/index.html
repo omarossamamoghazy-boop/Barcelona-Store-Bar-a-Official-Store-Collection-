@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barcelona Store — Barça Official Store Collection featuring 2027 jerseys, player editions, training wear, and limited drops in Egypt.">
+    <title>Barcelona Store — Barça Official Store Collection</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="announcement-bar" role="region" aria-label="Store promotion">
+    ✨ NEW 2027 COLLECTION OUT NOW · Free Express Shipping over <strong>EGP 5,000</strong> · Use code <strong>BARCA2027</strong> for 10% OFF
+</div>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo" aria-label="Barcelona Store Home">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text">
+                <strong>BARCELONA</strong>
+                <span>Store</span>
+            </div>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="shirts.html?category=player-edition">Players</a>
+            <a href="shirts.html?category=special-edition">Limited</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html" class="js-admin-only" style="display:none;">Admin</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn" aria-label="Account login">
+                <span aria-hidden="true">👤</span>
+                <span class="btn-label">Login</span>
+            </a>
+            <a href="cart.html" class="icon-btn cart-btn" aria-label="Shopping cart">
+                <span aria-hidden="true">🛍️</span>
+                <span class="btn-label">Cart</span>
+                <span class="cart-counter">0</span>
+            </a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+                &#9776;
+            </button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="shirts.html?category=player-edition">Player Editions</a>
+        <a href="shirts.html?category=special-edition">Limited Drops</a>
+        <a href="cart.html">My Cart</a>
+        <a href="login.html" id="mobileAuthLink">Login / Register</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>0
+        <a href="admin.html" class="js-admin-only" style="display:none;">Admin Panel</a>
+    </div>
+</aside>
+
+<main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-label="Barcelona Store Hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-grid">
+            <div>
+                <div class="hero-eyebrow">★ Spotify Camp Nou · Season 2027</div>
+                <h1 class="hero-title">
+                    Barça<br> <span class="accent-gold">Official Store </span><br>
+                    <span class="accent-blue">COLLECTION</span> 
+                </h1>
+                <p class="hero-subtitle">
+                    Més que un club. Explore authentic Blaugrana home shirts, stealth violet away editions, Lamine Yamal &amp; Pedri player jerseys, and ultra-rare collector drops delivered across Egypt.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="shirts.html" class="btn btn-gold btn-lg">Shop 2027 Collection</a>
+                    <a href="shirts.html?category=special-edition" class="btn btn-outline btn-lg">Limited Editions</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <strong>12+</strong>
+                        <span>Official Kits</span>
+                    </div>
+                    <div class="hero-stat">
+                        <strong>48H</strong>
+                        <span>Egypt Delivery</span>
+                    </div>
+                    <div class="hero-stat">
+                        <strong>100%</strong>
+                        <span>Authentic Grade</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-showcase" aria-hidden="true">
+                <a href="product.html?id=1" class="hero-card hero-card-main">
+                    <img src="assets/images/gavi.jpg" alt="Gavi wearing FC Barcelona 2027 Home Shirt">
+                    <div class="hero-card-caption">
+                        <span>Home Kit 2027</span>
+                        <strong>Blaugrana Classic</strong>
+                    </div>
+                </a>
+                <a href="product.html?id=2" class="hero-card hero-card-side">
+                    <img src="assets/images/black.jpg" alt="FC Barcelona 2027 Away Shirt">
+                    <div class="hero-card-caption">
+                        <span>Away Drop</span>
+                        <strong>Black &amp; Violet</strong>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <div class="hero-stripe" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= VALUE PROPS ================= -->
+    <section class="section" aria-label="Store benefits">
+        <div class="container features-strip">
+            <div class="feature-tile">
+                <div class="feature-icon" aria-hidden="true">🚚</div>
+                <div>
+                    <h4>Fast Egypt Shipping</h4>
+                    <p>Free express delivery on orders above EGP 5,000.</p>
+                </div>
+            </div>
+            <div class="feature-tile">
+                <div class="feature-icon" aria-hidden="true">🛡️</div>
+                <div>
+                    <h4>Verified Authentic</h4>
+                    <p>Matchday Aero-Fit weaves &amp; crisp gold crests.</p>
+                </div>
+            </div>
+            <div class="feature-tile">
+                <div class="feature-icon" aria-hidden="true">🔄</div>
+                <div>
+                    <h4>14-Day Easy Exchange</h4>
+                    <p>Hassle-free size swaps across Cairo &amp; Alexandria.</p>
+                </div>
+            </div>
+            <div class="feature-tile">
+                <div class="feature-icon" aria-hidden="true">💳</div>
+                <div>
+                    <h4>Flexible Checkout</h4>
+                    <p>Cash on Delivery, Card, or Vodafone Cash.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURED PRODUCTS (DYNAMIC) ================= -->
+    <section class="section section-alt" aria-labelledby="featuredTitle">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Curated Highlights</span>
+                    <h2 id="featuredTitle" class="section-title">Featured Products</h2>
+                    <p class="section-desc">Handpicked matchday kits, limited drops, and player editions.</p>
+                </div>
+                <a href="shirts.html" class="btn btn-outline">View All Kits &rarr;</a>
+            </div>
+            <div id="homeFeaturedGrid" class="products-grid">
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= COLLECTIONS ================= -->
+    <section class="section" aria-labelledby="collectionsTitle">
+        <div class="container">
+            <div class="section-header center">
+                <span class="eyebrow">Shop By Line</span>
+                <h2 id="collectionsTitle" class="section-title">Official Barcelona Collections</h2>
+            </div>
+            <div class="categories-grid">
+                <a href="shirts.html?category=home-kit" class="category-card">
+                    <img src="assets/images/basic.jpg" alt="Home Kit Collection" loading="lazy">
+                    <div class="card-overlay-info">
+                        <span>Matchday</span>
+                        <h3>Home Kits</h3>
+                    </div>
+                </a>
+                <a href="shirts.html?category=away-kit" class="category-card">
+                    <img src="assets/images/second.jpg" alt="Away Kit Collection" loading="lazy">
+                    <div class="card-overlay-info">
+                        <span>European Nights</span>
+                        <h3>Away Kits</h3>
+                    </div>
+                </a>
+                <a href="shirts.html?category=training" class="category-card">
+                    <img src="assets/images/training.jpg" alt="Training Collection" loading="lazy">
+                    <div class="card-overlay-info">
+                        <span>Performance</span>
+                        <h3>Training Gear</h3>
+                    </div>
+                </a>
+                <a href="shirts.html?category=coach-kit" class="category-card">
+                    <img src="assets/images/hansi.jpg" alt="Coach Kit Collection" loading="lazy">
+                    <div class="card-overlay-info">
+                        <span>Sideline</span>
+                        <h3>Coach Editions</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SPECIAL OFFER SPLIT ================= -->
+    <section class="section" aria-labelledby="offerTitle">
+        <div class="container">
+            <div class="promo-split">
+                <div class="promo-content">
+                    <span class="eyebrow">Limited Time Offer</span>
+                    <h2 id="offerTitle" class="section-title">Save 10% On The 2027 Drop</h2>
+                    <p class="section-desc">
+                        Upgrade your matchday wardrobe with our iconic Blaugrana &amp; Mamba Black away editions. Apply the promo code at checkout for instant savings.
+                    </p>
+                    <div class="promo-code-pill">CODE: BARCA2027</div>
+                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                        <a href="shirts.html?category=special-edition" class="btn btn-gold btn-lg">Shop Limited Drops</a>
+                        <a href="shirts.html" class="btn btn-outline btn-lg">Explore Catalog</a>
+                    </div>
+                </div>
+                <div class="promo-media">
+                    <img src="assets/images/photo_players.jpg" alt="FC Barcelona squad wearing Black and Violet Away Kit" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURED PLAYERS ================= -->
+    <section class="section section-alt" aria-labelledby="playersTitle">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Icons of 2027</span>
+                    <h2 id="playersTitle" class="section-title">Player Collections</h2>
+                    <p class="section-desc">Tap any star to filter jerseys worn by your favorite Blaugrana player.</p>
+                </div>
+            </div>
+            <div class="players-grid">
+                <a href="shirts.html?player=Lamine%20Yamal" class="player-card">
+                    <span class="player-number">19</span>
+                    <img src="assets/images/yamalplayer.jpg" alt="Lamine Yamal Player Edition" loading="lazy">
+                    <div class="card-overlay-info">
+                        <span>Winger</span>
+                        <h3>Lamine Yamal</h3>
+                    </div>
+                </a>
+                <a href="shirts.html?player=Pedri" class="player-card">
+                    <span class="player-number">8</span>
+                    <img src="assets/images/pedri.jpg" alt="Pedri #8 Fan Edition" loading="lazy">
+                    <div class="card-overlay-info">
+                        <span>Midfielder</span>
+                        <h3>Pedri González</h3>
+                    </div>
+                </a>
+                <a href="shirts.html?player=Raphinha" class="player-card">
+                    <span class="player-number">11</span>
+                    <img src="assets/images/rapha.jpg" alt="Raphinha Matchday Player Kit" loading="lazy">
+                    <div class="card-overlay-info">
+                        <span>Captain</span>
+                        <h3>Raphinha</h3>
+                    </div>
+                </a>
+                <a href="shirts.html?player=Frenkie%20de%20Jong" class="player-card">
+                    <span class="player-number">21</span>
+                    <img src="assets/images/deyong.jpg" alt="Frenkie de Jong Authentic Home Kit" loading="lazy">
+                    <div class="card-overlay-info">
+                        <span>Midfielder</span>
+                        <h3>Frenkie de Jong</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= LATEST ARRIVALS ================= -->
+    <section class="section" aria-labelledby="arrivalsTitle">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Just Landed</span>
+                    <h2 id="arrivalsTitle" class="section-title">New 2027 Arrivals</h2>
+                </div>
+                <a href="shirts.html?sort=newest" class="btn btn-outline">See Latest &rarr;</a>
+            </div>
+            <div id="homeNewArrivalsGrid" class="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- ================= BEST SELLERS ================= -->
+    <section class="section section-alt" aria-labelledby="bestTitle">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Fan Favorites</span>
+                    <h2 id="bestTitle" class="section-title">Best Sellers</h2>
+                </div>
+                <a href="shirts.html?sort=price_desc" class="btn btn-outline">Shop All &rarr;</a>
+            </div>
+            <div id="homeBestSellersGrid" class="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- ================= TEAM SPOTLIGHT ================= -->
+    <section class="section" aria-label="FC Barcelona Trophy Celebration">
+        <div class="container">
+            <div class="team-banner-card">
+                <img src="assets/images/team.jpg" alt="FC Barcelona Champions celebrating at Spotify Camp Nou" loading="lazy">
+                <div class="team-banner-overlay">
+                    <span class="eyebrow">Spotify Camp Nou</span>
+                    <h2 class="section-title">One Club. One Passion. One Future.</h2>
+                    <p class="section-desc">Join thousands of Culers across Egypt proudly wearing the Blaugrana colors every matchday.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CUSTOMER REVIEWS ================= -->
+    <section class="section section-alt" aria-labelledby="reviewsTitle">
+        <div class="container">
+            <div class="section-header center">
+                <span class="eyebrow">Verified Culers</span>
+                <h2 id="reviewsTitle" class="section-title">Customer Reviews</h2>
+            </div>
+            <div id="homeReviewsGrid" class="reviews-grid"></div>
+        </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section class="section" aria-labelledby="newsletterTitle">
+        <div class="container">
+            <div class="newsletter-box">
+                <span class="eyebrow">Culers Insider</span>
+                <h2 id="newsletterTitle" class="section-title">Never Miss a Limited Kit Drop</h2>
+                <p class="section-desc" style="margin:8px auto 0;">
+                    Subscribe for early access to Cactus Jack collaborations, restock alerts, and exclusive student discounts.
+                </p>
+                <form class="newsletter-form js-newsletter-form" novalidate>
+                    <label for="homeNewsletterEmail" class="sr-only">Email address</label>
+                    <input type="email" id="homeNewsletterEmail" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-gold btn-lg">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="store-logo">
+                    <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+                    <div class="logo-text">
+                        <strong>BARCELONA</strong>
+                        <span>Store</span>
+                    </div>
+                </a>
+                <p>Official-inspired FC Barcelona merchandise store </p>
+            </div>
+            <div class="footer-col">
+                <h3>Collections</h3>
+                <a href="shirts.html">All Jerseys</a>
+                <a href="shirts.html?category=home-kit">Home Kits</a>
+                <a href="shirts.html?category=away-kit">Away Kits</a>
+                <a href="shirts.html?category=player-edition">Player Editions</a>
+                <a href="shirts.html?category=special-edition">Limited Drops</a>
+            </div>
+            <div class="footer-col">
+                <h3>Customer Care</h3>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="cart.html">Shopping Cart</a>
+                <a href="profile.html">Order History</a>
+            </div>
+            <div class="footer-col">
+                <h3>Official &amp; Account</h3>
+                <a href="https://www.fcbarcelona.com" target="_blank" rel="noopener">FCBarcelona.com ↗</a>
+                <a href="login.html">Account Login</a>
+                <a href="register.html">Create Account</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2027 <strong>Barcelona </strong> · All Rights Reserved</span>
+            
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

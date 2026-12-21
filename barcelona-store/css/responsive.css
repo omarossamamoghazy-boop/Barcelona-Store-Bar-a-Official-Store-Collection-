@@ -1,0 +1,149 @@
+/* =====================================================================
+   BARCELONA STORE — RESPONSIVE BREAKPOINTS
+   Desktop, Tablet (<=1024px), Mobile (<=768px & <=480px)
+   ===================================================================== */
+
+@media (max-width: 1120px) {
+    .products-grid,
+    .categories-grid,
+    .players-grid,
+    .features-strip,
+    .stats-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .filter-toolbar {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 960px) {
+    .main-nav {
+        display: none;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 48px 0 68px;
+    }
+
+    .hero-grid,
+    .product-detail-layout,
+    .cart-layout,
+    .checkout-layout,
+    .promo-split {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-gallery,
+    .summary-card {
+        position: static;
+    }
+
+    .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .promo-content {
+        padding: 36px 28px;
+    }
+}
+
+@media (max-width: 720px) {
+    .container,
+    .header-inner {
+        padding: 0 16px;
+    }
+
+    .section {
+        padding: 56px 0;
+    }
+
+    .products-grid,
+    .categories-grid,
+    .players-grid,
+    .features-strip,
+    .stats-grid,
+    .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .form-row,
+    .filter-toolbar {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item-card {
+        grid-template-columns: 84px 1fr;
+        gap: 14px;
+    }
+
+    .cart-item-card .cart-item-actions {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .cart-item-card img {
+        width: 84px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .team-banner-card {
+        aspect-ratio: 4 / 3;
+    }
+
+    .team-banner-overlay {
+        padding: 22px;
+    }
+
+    .form-card {
+        padding: 24px 18px;
+    }
+
+    .icon-btn .btn-label {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .products-grid,
+    .categories-grid,
+    .players-grid,
+    .features-strip,
+    .stats-grid,
+    .reviews-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-showcase {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 10px;
+    }
+
+    .hero-stats {
+        gap: 18px;
+    }
+
+    .logo-text strong {
+        font-size: 1.2rem;
+    }
+
+    .announcement-bar {
+        font-size: 0.74rem;
+    }
+}

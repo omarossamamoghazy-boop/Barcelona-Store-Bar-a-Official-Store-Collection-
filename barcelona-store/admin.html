@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Admin Console</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Storefront</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="profile.html">My Profile</a>
+            <a href="admin.html" class="active">Admin</a>
+        </nav>
+        <div class="header-actions">
+            <a href="profile.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Admin</span></a>
+        </div>
+    </div>
+</header>
+
+<section class="page-banner">
+    <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Admin Dashboard</span></nav>
+        <h1>Store Management Console</h1>
+        <p>Manage store inventory, add new products, update customer order statuses, and review contact messages.</p>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container" id="adminRoot">
+        <!-- KPI Cards -->
+        <div class="stats-grid">
+            <div class="stat-card"><span>Active Products</span><strong id="statProducts">—</strong></div>
+            <div class="stat-card"><span>Total Orders</span><strong id="statOrders">—</strong></div>
+            <div class="stat-card"><span>Total Revenue</span><strong id="statRevenue">—</strong></div>
+            <div class="stat-card"><span>Inbox Messages</span><strong id="statMessages">—</strong></div>
+        </div>
+
+        <div class="tabs-bar" role="tablist">
+            <button type="button" class="tab-btn active" data-tab="tabProducts">Products</button>
+            <button type="button" class="tab-btn" data-tab="tabOrders">Orders</button>
+            <button type="button" class="tab-btn" data-tab="tabMessages">Messages</button>
+            <button type="button" class="tab-btn" data-tab="tabAddProduct">+ Add Product</button>
+        </div>
+
+        <div id="tabProducts" class="admin-tab-panel form-card table-scroll">
+            <table class="data-table">
+                <thead><tr><th>ID</th><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Badge</th><th>Action</th></tr></thead>
+                <tbody id="adminProductsBody"><tr><td colspan="7">Loading...</td></tr></tbody>
+            </table>
+        </div>
+
+        <div id="tabOrders" class="admin-tab-panel form-card table-scroll" style="display:none;">
+            <table class="data-table">
+                <thead><tr><th>Order #</th><th>Customer</th><th>City</th><th>Total</th><th>Status</th><th>Update</th></tr></thead>
+                <tbody id="adminOrdersBody"><tr><td colspan="6">Loading...</td></tr></tbody>
+            </table>
+        </div>
+
+        <div id="tabMessages" class="admin-tab-panel form-card table-scroll" style="display:none;">
+            <table class="data-table">
+                <thead><tr><th>Sender</th><th>Subject</th><th>Message</th><th>Status</th><th>Action</th></tr></thead>
+                <tbody id="adminMessagesBody"><tr><td colspan="5">Loading...</td></tr></tbody>
+            </table>
+        </div>
+
+        <div id="tabAddProduct" class="admin-tab-panel form-card" style="display:none;max-width:700px;">
+            <h2 style="font-family:var(--font-display);font-size:1.7rem;text-transform:uppercase;margin-bottom:14px;">Add New Product</h2>
+            <div id="adminProductAlert" class="alert"></div>
+            <form id="adminAddProductForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="pName">Product Name</label>
+                        <input type="text" id="pName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="pSku">SKU</label>
+                        <input type="text" id="pSku" class="form-control" placeholder="FCB-27-NEW-13">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="pCategory">Category</label>
+                        <select id="pCategory" class="form-control">
+                            <option value="1">Home Kit Collection</option>
+                            <option value="2">Away Kit Collection</option>
+                            <option value="3">Player Edition</option>
+                            <option value="4">Training Collection</option>
+                            <option value="5">Fan Edition</option>
+                            <option value="6">Special &amp; Limited Edition</option>
+                            <option value="7">Coach Kit Collection</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="pPrice">Price (EGP)</label>
+                        <input type="number" id="pPrice" class="form-control" min="1" step="1" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="pStock">Stock Quantity</label>
+                        <input type="number" id="pStock" class="form-control" min="1" value="25">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="pPlayer">Player Name (Optional)</label>
+                        <input type="text" id="pPlayer" class="form-control">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="pBadge">Badge (NEW, SALE, LIMITED)</label>
+                        <input type="text" id="pBadge" class="form-control" value="NEW">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="pImage">Image Path</label>
+                        <input type="text" id="pImage" class="form-control" value="assets/images/basic.jpg">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="pDesc">Short Description</label>
+                    <textarea id="pDesc" class="form-control" style="min-height:80px;"></textarea>
+                </div>
+                <button type="submit" class="btn btn-gold btn-lg">Save Product</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

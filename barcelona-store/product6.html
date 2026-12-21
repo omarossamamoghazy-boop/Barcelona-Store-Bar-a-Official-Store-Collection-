@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limited Barcelona Retro Polo — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-product-id="6">
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html" class="js-admin-only" style="display:none;">Admin</a>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Login</span></a>
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="cart.html">My Cart</a>
+        <a href="login.html" id="mobileAuthLink">Login / Register</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</aside>
+
+<main class="section">
+    <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb" style="margin-bottom:24px;">
+            <a href="index.html">Home</a><span>/</span>
+            <a href="shirts.html">Jerseys</a><span>/</span>
+            <span id="breadcrumbProduct">Limited Barcelona Retro Polo</span>
+        </nav>
+
+        <div id="dynamicProductRoot" class="product-detail-layout">
+            <div class="skeleton-card" style="height:520px;"></div>
+            <div class="skeleton-card" style="height:520px;"></div>
+        </div>
+
+        <section class="section" style="padding-bottom:24px;">
+            <div class="product-detail-layout" style="gap:36px;">
+                <div>
+                    <span class="eyebrow">Fan Feedback</span>
+                    <h2 class="section-title" style="margin-bottom:20px;">Customer Reviews</h2>
+                    <div id="productReviewsList"></div>
+                </div>
+                <div class="form-card">
+                    <h3 style="font-family:var(--font-display);font-size:1.6rem;text-transform:uppercase;margin-bottom:16px;">Write a Review</h3>
+                    <div id="reviewAlert" class="alert"></div>
+                    <form id="reviewForm" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="reviewerName">Your Name</label>
+                            <input type="text" id="reviewerName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="reviewRating">Rating</label>
+                            <select id="reviewRating" class="form-control">
+                                <option value="5">★★★★★ (5/5)</option>
+                                <option value="4">★★★★☆ (4/5)</option>
+                                <option value="3">★★★☆☆ (3/5)</option>
+                                <option value="2">★★☆☆☆ (2/5)</option>
+                                <option value="1">★☆☆☆☆ (1/5)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="reviewComment">Review</label>
+                            <textarea id="reviewComment" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold btn-block">Submit Review</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-bottom:0;">
+            <div class="section-header">
+                <div><span class="eyebrow">Complete The Kit</span><h2 class="section-title">You May Also Like</h2></div>
+            </div>
+            <div id="relatedProductsGrid" class="products-grid"></div>
+        </section>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong></span>
+            <div style="display:flex;gap:18px;">
+                <a href="index.html">Home</a>
+                <a href="shirts.html">Jerseys</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/product.js"></script>
+</body>
+</html>

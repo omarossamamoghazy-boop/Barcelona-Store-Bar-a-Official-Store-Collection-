@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jerseys &amp; Collections — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="announcement-bar">
+    Use code <strong>BARCA2027</strong> for 10% OFF · Free Shipping over <strong>EGP 5,000</strong>
+</div>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html" class="active">Jerseys</a>
+            <a href="shirts.html?category=player-edition">Players</a>
+            <a href="shirts.html?category=special-edition">Limited</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="admin.html" class="js-admin-only" style="display:none;">Admin</a>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Login</span></a>
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="cart.html">My Cart</a>
+        <a href="login.html" id="mobileAuthLink">Login / Register</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+</aside>
+
+<section class="page-banner">
+    <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span>/</span><span>Jerseys Catalog</span>
+        </nav>
+        <h1>2027 Jerseys &amp; Collections</h1>
+        <p>Browse the full 2027 range — search, filter by player or price, and sort to find your perfect Barça shirt.</p>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container">
+        <!-- Category Pills -->
+        <div class="category-pills" role="tablist" aria-label="Filter by category">
+            <button type="button" class="pill active" data-category="all">All Collections</button>
+            <button type="button" class="pill" data-category="home-kit">Home Kit</button>
+            <button type="button" class="pill" data-category="away-kit">Away Kit</button>
+            <button type="button" class="pill" data-category="player-edition">Player Edition</button>
+            <button type="button" class="pill" data-category="training">Training</button>
+            <button type="button" class="pill" data-category="fan-edition">Fan Edition</button>
+            <button type="button" class="pill" data-category="special-edition">Special &amp; Limited</button>
+            <button type="button" class="pill" data-category="coach-kit">Coach Kit</button>
+        </div>
+
+        <!-- Filter Toolbar -->
+        <div class="filter-toolbar" role="search">
+            <div>
+                <label class="form-label" for="catalogSearch">Search Kits or Players</label>
+                <input type="search" id="catalogSearch" class="form-control" placeholder="e.g., Yamal, Pedri, Away, Retro...">
+            </div>
+            <div>
+                <label class="form-label" for="catalogPlayer">Featured Player</label>
+                <select id="catalogPlayer" class="form-control">
+                    <option value="">All Players</option>
+                    <option value="Lamine Yamal">Lamine Yamal</option>
+                    <option value="Pedri">Pedri</option>
+                    <option value="Gavi">Gavi</option>
+                    <option value="Raphinha">Raphinha</option>
+                    <option value="Frenkie de Jong">Frenkie de Jong</option>
+                    <option value="Pau Cubarsí">Pau Cubarsí</option>
+                    <option value="Hansi Flick">Hansi Flick</option>
+                </select>
+            </div>
+            <div>
+                <label class="form-label" for="catalogMaxPrice">Max Price</label>
+                <select id="catalogMaxPrice" class="form-control">
+                    <option value="">Any Price</option>
+                    <option value="3500">Under EGP 3,500</option>
+                    <option value="4000">Under EGP 4,000</option>
+                    <option value="4400">Under EGP 4,400</option>
+                </select>
+            </div>
+            <div>
+                <label class="form-label" for="catalogSort">Sort By</label>
+                <select id="catalogSort" class="form-control">
+                    <option value="featured">Featured</option>
+                    <option value="price_asc">Price: Low to High</option>
+                    <option value="price_desc">Price: High to Low</option>
+                    <option value="name_asc">Name: A–Z</option>
+                    <option value="category">Category</option>
+                    <option value="newest">Newest Arrivals</option>
+                </select>
+            </div>
+            <button type="button" id="resetFiltersBtn" class="btn btn-outline">Reset</button>
+        </div>
+
+        <div class="toolbar-status">
+            <strong id="catalogCount">Loading catalog...</strong>
+            <span id="catalogSource" style="color:var(--gold-400);">Connecting to API...</span>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="catalogGrid" class="products-grid" aria-live="polite">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong> · Official-Inspired Store</span>
+            <div style="display:flex;gap:18px;flex-wrap:wrap;">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

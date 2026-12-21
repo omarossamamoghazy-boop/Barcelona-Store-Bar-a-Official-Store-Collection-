@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog store="Barcelona Store" season="2027" currency="EGP" generated="2026-12-20">
+    <product id="1" sku="FCB-27-HOM-01" featured="true" stock="42">
+        <name>Men's FC Barcelona Home Shirt</name>
+        <category slug="home-kit">Home Kit Collection</category>
+        <price currency="EGP">3899.00</price>
+        <originalPrice currency="EGP">4299.00</originalPrice>
+        <player>Gavi</player>
+        <badge>NEW</badge>
+        <sizes>S,M,L,XL,XXL</sizes>
+        <image>assets/images/gavi.jpg</image>
+        <summary>Official 2027 Blaugrana Home Kit worn at Spotify Camp Nou.</summary>
+    </product>
+    <product id="2" sku="FCB-27-AWY-02" featured="true" stock="35">
+        <name>Men's FC Barcelona Away Shirt</name>
+        <category slug="away-kit">Away Kit Collection</category>
+        <price currency="EGP">3799.00</price>
+        <player>Frenkie de Jong</player>
+        <badge>NEW</badge>
+        <sizes>S,M,L,XL,XXL</sizes>
+        <image>assets/images/black.jpg</image>
+        <summary>Stealth black-to-violet gradient away jersey with metallic gold crest.</summary>
+    </product>
+    <product id="3" sku="FCB-27-PLY-03" featured="true" stock="28">
+        <name>Barcelona Player Edition Shirt</name>
+        <category slug="player-edition">Player Edition</category>
+        <price currency="EGP">4299.00</price>
+        <originalPrice currency="EGP">4799.00</originalPrice>
+        <player>Lamine Yamal</player>
+        <badge>BEST SELLER</badge>
+        <sizes>S,M,L,XL</sizes>
+        <image>assets/images/yamalplayer.jpg</image>
+        <summary>Authentic slim-fit match jersey featured by Lamine Yamal.</summary>
+    </product>
+    <product id="4" sku="FCB-27-TRN-04" featured="false" stock="50">
+        <name>Men's Barcelona Training Shirt</name>
+        <category slug="training">Training Collection</category>
+        <price currency="EGP">3499.00</price>
+        <player>Héctor Fort</player>
+        <badge>NEW</badge>
+        <sizes>S,M,L,XL,XXL</sizes>
+        <image>assets/images/training2.jpg</image>
+        <summary>Crimson matchday warm-up and training jersey for high tempo.</summary>
+    </product>
+    <product id="5" sku="FCB-27-FAN-05" featured="true" stock="60">
+        <name>Barcelona Fan Edition Shirt — Pedri #8</name>
+        <category slug="fan-edition">Fan Edition</category>
+        <price currency="EGP">2999.00</price>
+        <originalPrice currency="EGP">3399.00</originalPrice>
+        <player>Pedri</player>
+        <badge>SALE</badge>
+        <sizes>S,M,L,XL,XXL</sizes>
+        <image>assets/images/pedri.jpg</image>
+        <summary>Stadium replica shirt featuring official gold Pedri #8 back print.</summary>
+    </product>
+    <product id="6" sku="FCB-27-SPC-06" featured="true" stock="15">
+        <name>Limited Barcelona Retro Polo</name>
+        <category slug="special-edition">Special &amp; Limited Edition</category>
+        <price currency="EGP">4499.00</price>
+        <badge>LIMITED</badge>
+        <sizes>S,M,L,XL</sizes>
+        <image>assets/images/spicial.jpg</image>
+        <summary>Heritage dark navy &amp; garnet polo with central crest design.</summary>
+    </product>
+    <product id="7" sku="FCB-27-CCH-07" featured="false" stock="20">
+        <name>Barcelona Coach Quarter-Zip Top</name>
+        <category slug="coach-kit">Coach Kit Collection</category>
+        <price currency="EGP">3999.00</price>
+        <player>Hansi Flick</player>
+        <sizes>M,L,XL,XXL</sizes>
+        <image>assets/images/hansi.jpg</image>
+        <summary>Official technical sideline zip worn by Hansi Flick and staff.</summary>
+    </product>
+    <product id="8" sku="FCB-27-LTD-08" featured="true" stock="12">
+        <name>Barcelona Cactus Jack Limited Edition</name>
+        <category slug="special-edition">Special &amp; Limited Edition</category>
+        <price currency="EGP">4599.00</price>
+        <originalPrice currency="EGP">5199.00</originalPrice>
+        <badge>LIMITED</badge>
+        <sizes>S,M,L,XL</sizes>
+        <image>assets/images/limited.jpg</image>
+        <summary>Ultra-rare half-and-half navy &amp; garnet collaboration jersey.</summary>
+    </product>
+    <product id="9" sku="FCB-27-PLY-09" featured="true" stock="22">
+        <name>Raphinha Matchday Player Kit</name>
+        <category slug="player-edition">Player Edition</category>
+        <price currency="EGP">4399.00</price>
+        <player>Raphinha</player>
+        <badge>POPULAR</badge>
+        <sizes>S,M,L,XL</sizes>
+        <image>assets/images/rapha.jpg</image>
+        <summary>Authentic Blaugrana home match shirt worn by captain Raphinha.</summary>
+    </product>
+    <product id="10" sku="FCB-27-PLY-10" featured="false" stock="27">
+        <name>Frenkie de Jong Authentic Home Kit</name>
+        <category slug="player-edition">Player Edition</category>
+        <price currency="EGP">4199.00</price>
+        <player>Frenkie de Jong</player>
+        <sizes>S,M,L,XL,XXL</sizes>
+        <image>assets/images/deyong.jpg</image>
+        <summary>Midfield control meets tailored Blaugrana authentic construction.</summary>
+    </product>
+    <product id="11" sku="FCB-27-TRN-11" featured="false" stock="30">
+        <name>Pro Pitch Long-Sleeve Training Top</name>
+        <category slug="training">Training Collection</category>
+        <price currency="EGP">3299.00</price>
+        <originalPrice currency="EGP">3699.00</originalPrice>
+        <player>Pau Cubarsí</player>
+        <badge>SALE</badge>
+        <sizes>S,M,L,XL</sizes>
+        <image>assets/images/training.jpg</image>
+        <summary>Blush-coral quarter-zip performance top seen at training ground.</summary>
+    </product>
+    <product id="12" sku="FCB-27-AWY-12" featured="false" stock="19">
+        <name>Mamba Black &amp; Purple Collector Jersey</name>
+        <category slug="away-kit">Away Kit Collection</category>
+        <price currency="EGP">4099.00</price>
+        <badge>NEW</badge>
+        <sizes>S,M,L,XL</sizes>
+        <image>assets/images/second.jpg</image>
+        <summary>Special showcase cut of the dark purple gradient away kit.</summary>
+    </product>
+</catalog>

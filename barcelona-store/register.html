@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Login</span></a>
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="login.html">Sign In</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</aside>
+
+<main class="container">
+    <div class="auth-wrapper" style="max-width:600px;">
+        <div class="form-card">
+            <div style="text-align:center;margin-bottom:24px;">
+                <span class="eyebrow">Join The Culers</span>
+                <h1 style="font-family:var(--font-display);font-size:2.3rem;text-transform:uppercase;">Create Account</h1>
+                <p style="color:var(--text-secondary);font-size:0.9rem;">Join Barcelona Store to save your details, track your orders and sync your Barça cart.</p>
+            </div>
+
+            <div id="registerAlert" class="alert" role="alert"></div>
+
+            <form id="registerForm" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="full_name">Full Name</label>
+                        <input type="text" id="full_name" class="form-control" placeholder="e.g., Yahia Mohamed" required>
+                        <small id="fullNameError" class="field-error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="you@example.com" required>
+                        <small id="emailError" class="field-error"></small>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="+20 100 123 4567">
+                        <small id="phoneError" class="field-error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="city">City</label>
+                        <select id="city" class="form-control">
+                            <option value="Cairo">Cairo</option>
+                            <option value="Alexandria">Alexandria</option>
+                            <option value="Giza">Giza</option>
+                            <option value="Borg El Arab">Borg El Arab</option>
+                            <option value="New Cairo">New Cairo</option>
+                            <option value="Mansoura">Mansoura</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="address">Shipping Address</label>
+                    <input type="text" id="address" class="form-control" placeholder="Street, building, district">
+                    <small id="addressError" class="field-error"></small>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="password">Password</label>
+                        <input type="password" id="password" class="form-control" placeholder="Min 8 chars, A-z &amp; 0-9" required>
+                        <small id="passwordError" class="field-error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="confirm_password">Confirm Password</label>
+                        <input type="password" id="confirm_password" class="form-control" placeholder="Repeat password" required>
+                        <small id="confirmPasswordError" class="field-error"></small>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-gold btn-lg btn-block">Create Account</button>
+            </form>
+
+            <div style="margin-top:20px;text-align:center;font-size:0.9rem;color:var(--text-secondary);">
+                Already have an account?
+                <a href="login.html" style="color:var(--gold-400);font-weight:700;">Sign In Here</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong></span>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

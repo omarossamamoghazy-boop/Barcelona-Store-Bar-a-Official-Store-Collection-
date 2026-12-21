@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html" id="navAuthLink" class="icon-btn"><span aria-hidden="true">👤</span><span class="btn-label">Login</span></a>
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="cart.html">My Cart</a>
+        <a href="login.html" id="mobileAuthLink">Login / Register</a>
+    </div>
+</aside>
+
+<section class="page-banner">
+    <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="cart.html">Cart</a><span>/</span><span>Checkout</span></nav>
+        <h1>Secure Checkout</h1>
+        <p>Complete your delivery details and review your items and confirm your order.</p>
+    </div>
+</section>
+
+<main class="section">
+    <div class="container">
+        <div id="checkoutLayout" class="checkout-layout">
+            <div class="form-card">
+                <h2 style="font-family:var(--font-display);font-size:1.8rem;text-transform:uppercase;margin-bottom:18px;">Shipping &amp; Payment</h2>
+                <div id="checkoutAlert" class="alert"></div>
+
+                <form id="checkoutForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="customer_name">Full Name</label>
+                            <input type="text" id="customer_name" class="form-control" placeholder="e.g., Yahia Mohamed" required>
+                            <small id="errName" class="field-error"></small>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="customer_email">Email Address</label>
+                            <input type="email" id="customer_email" class="form-control" placeholder="you@example.com" required>
+                            <small id="errEmail" class="field-error"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="customer_phone">Phone Number</label>
+                            <input type="tel" id="customer_phone" class="form-control" placeholder="+20 100 123 4567" required>
+                            <small id="errPhone" class="field-error"></small>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="city">City / Governorate</label>
+                            <select id="city" class="form-control">
+                                <option value="Cairo">Cairo</option>
+                                <option value="Alexandria">Alexandria</option>
+                                <option value="Giza">Giza</option>
+                                <option value="New Cairo">New Cairo</option>
+                                <option value="Borg El Arab">Borg El Arab</option>
+                                <option value="Mansoura">Mansoura</option>
+                                <option value="Tanta">Tanta</option>
+                                <option value="Hurghada">Hurghada</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="shipping_address">Street Address</label>
+                        <input type="text" id="shipping_address" class="form-control" placeholder="Building, street, district, apartment" required>
+                        <small id="errAddress" class="field-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="notes">Delivery Notes (Optional)</label>
+                        <textarea id="notes" class="form-control" style="min-height:80px;" placeholder="e.g., Call before arrival, deliver after 5 PM"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <span class="form-label">Payment Method</span>
+                        <div style="display:grid;gap:10px;margin-top:6px;">
+                            <label style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);cursor:pointer;background:rgba(4,11,24,0.45);">
+                                <input type="radio" name="payment_method" value="cod" checked>
+                                <span><strong>Cash on Delivery</strong> — Pay when your Barça kit arrives</span>
+                            </label>
+                            <label style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);cursor:pointer;background:rgba(4,11,24,0.45);">
+                                <input type="radio" name="payment_method" value="vodafone_cash">
+                                <span><strong>Vodafone Cash</strong> — Instant mobile wallet confirmation</span>
+                            </label>
+                            <label style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);cursor:pointer;background:rgba(4,11,24,0.45);">
+                                <input type="radio" name="payment_method" value="card">
+                                <span><strong>Bank Card (Demo)</strong> — Demo payment — no real charge</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold btn-lg btn-block">Confirm &amp; Place Order</button>
+                </form>
+            </div>
+
+            <aside id="checkoutSummary" class="summary-card"></aside>
+        </div>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong></span>
+            <a href="cart.html">&larr; Back to Cart</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — Barcelona Store</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="store-header">
+    <div class="header-inner">
+        <a href="index.html" class="store-logo">
+            <img src="assets/images/logo.jpg" alt="FC Barcelona Crest">
+            <div class="logo-text"><strong>BARCELONA</strong><span>Store</span></div>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shirts.html">Jerseys</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <a href="cart.html" class="icon-btn cart-btn"><span aria-hidden="true">🛍️</span><span class="btn-label">Cart</span><span class="cart-counter">0</span></a>
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+        </div>
+    </div>
+</header>
+
+<aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-panel">
+        <button type="button" class="close-mobile-nav" aria-label="Close menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shirts.html">All Jerseys</a>
+        <a href="register.html">Create Account</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</aside>
+
+<main class="container">
+    <div class="auth-wrapper">
+        <div class="form-card">
+            <div style="text-align:center;margin-bottom:24px;">
+                <img src="assets/images/logo.jpg" alt="FC Barcelona Crest" style="width:64px;height:64px;border-radius:50%;margin:0 auto 12px;border:2px solid var(--gold-500);">
+                <span class="eyebrow">Member Access</span>
+                <h1 style="font-family:var(--font-display);font-size:2.3rem;text-transform:uppercase;">Sign In</h1>
+                <p style="color:var(--text-secondary);font-size:0.9rem;">Access your orders, saved profile, and synced Barça cart.</p>
+            </div>
+
+            <div id="loginAlert" class="alert" role="alert"></div>
+
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label class="form-label" for="email">Email Address</label>
+                    <input type="email" id="email" class="form-control" placeholder="Enter your email" autocomplete="email" required>
+                    <small id="emailError" class="field-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="password">Password</label>
+                    <input type="password" id="password" class="form-control" placeholder="Enter your password" autocomplete="current-password" required>
+                    <small id="passwordError" class="field-error"></small>
+                </div>
+
+                <button type="submit" class="btn btn-gold btn-lg btn-block">Sign In</button>
+            </form>
+
+            <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--border-subtle);text-align:center;font-size:0.9rem;color:var(--text-secondary);">
+                New to Barcelona Store?
+                <a href="register.html" style="color:var(--gold-400);font-weight:700;">Create an Account</a>
+            </div>
+
+            <div class="alert alert-info show" style="margin-top:18px;margin-bottom:0;font-size:0.78rem;">
+                <strong>Demo Accounts:</strong><br>
+                Customer: <code>fan@barcaproject2027.com</code> / <code>Culers@2027</code><br>
+                Admin: <code>admin@barcaproject2027.com</code> / <code>BarcaAdmin@2027</code>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="store-footer">
+    <div class="container">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+            <span>© 2027 <strong>Barcelona Store</strong></span>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
